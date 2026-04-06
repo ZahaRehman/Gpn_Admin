@@ -1,0 +1,28 @@
+project_id = "sahgcaxuhpcuxnnjkdjm"
+
+[functions.verify-agency]
+verify_jwt = false
+
+[functions.validate-registration-code]
+verify_jwt = false
+
+[functions.register-admin]
+verify_jwt = false
+
+[functions.get-admin-listings]
+verify_jwt = false
+
+[functions.send-admin-invite]
+verify_jwt = false
+
+[functions.update-listing-sanity-status]
+verify_jwt = false
+
+[functions.update-listing-content]
+verify_jwt = false
+
+[functions.deactivate-listing]
+verify_jwt = false
+
+[functions.deactivate-all-listings]
+verify_jwt = false
